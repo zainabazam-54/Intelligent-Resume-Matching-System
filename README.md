@@ -42,3 +42,10 @@ Unlike traditional keyword matching, this system can handle **text-based PDFs** 
 
 ```bash
 pip install pdfplumber pytesseract pillow scikit-learn nltk pandas
+```
+##Dataset
+Use IT resumes from IT folder in:
+**https://www.kaggle.com/datasets/hadikp/resume-data-pdf/versions/1**
+
+
+
